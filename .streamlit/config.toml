@@ -1,0 +1,12 @@
+# Base theme. The heavy lifting is in src/app.py's injected CSS, but this sets
+# the foundation so built-in widgets (slider, links, focus rings) match.
+[theme]
+base = "dark"
+primaryColor = "#7df9ff"
+backgroundColor = "#0d0e1c"
+secondaryBackgroundColor = "#14162e"
+textColor = "#c8d3f5"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

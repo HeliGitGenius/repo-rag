@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vector store (rebuildable from PDFs). Comment this out if you want to
+# commit a prebuilt index to Hugging Face Spaces so it doesn't re-ingest.
+chroma_db/
+
+# OS
+.DS_Store

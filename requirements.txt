@@ -1,0 +1,10 @@
+# RepoRAG dependencies
+# Version floors chosen so the exact APIs used in this project are present.
+
+streamlit>=1.40
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+huggingface_hub>=0.34.0          # provides InferenceClient + Inference Providers
+PyMuPDF>=1.24.0                   # imported as `fitz`
+langchain-text-splitters>=0.3.0  # RecursiveCharacterTextSplitter
+numpy>=1.26
