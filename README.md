@@ -9,6 +9,8 @@ claim.
 Built to demonstrate the full RAG pipeline end-to-end:
 **chunking → embedding → vector retrieval → grounded generation.**
 
+**[Open the live demo](https://huggingface.co/spaces/Helim/repo-rag)** on Hugging Face Spaces. If it is asleep, press *Restart this Space* and give it a minute.
+
 ---
 
 ## ✨ Features
@@ -153,23 +155,6 @@ export HF_MODEL=Qwen/Qwen2.5-7B-Instruct
    `python src/ingest.py` locally, and commit the `chroma_db/` folder.
    (Alternatively, upload PDFs and click *Build index* from the sidebar once the
    Space is live.)
-
----
-
-## 🖼️ Screenshot
-
-> _Add a screenshot of the running app here, e.g._ `docs/screenshot.png`
->
-> ![RepoRAG UI](docs/screenshot.png)
-
----
-
-## 📝 Resume bullet
-
-> Built **RepoRAG**, a RAG research assistant (ChromaDB + `all-MiniLM-L6-v2`
-> embeddings + Hugging Face Inference Providers) enabling natural-language
-> querying over 10+ ML papers with citation-backed answers and sub-2s retrieval;
-> deployed on Hugging Face Spaces with a Streamlit UI.
 
 ---
 
